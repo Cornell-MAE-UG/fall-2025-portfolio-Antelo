@@ -31,13 +31,17 @@ A spreadsheet calculator was used to compute calculations for our baseline desig
 Below is the spreadsheet calculator for the baseline design, including computed factors of safety and comparison to requirements. This design did not meet load point deflection or crack growth requirements. The maximum normal stress was 45000 psi, and the total load point deflection was 
 0.33 in.
 
-INSERT PHOTO HERE
+![Baseline design spreadsheet]({{ "assets/images/baseline-design-spreadsheet.png" | relative_url }}){: .full-width-image}
 
 ### FEM Analysis
 
 A CAD model of the baseline design was produced in Fusion 360 including the ⅜ x ⅜ inch drive. Then, the clamped boundary condition and load point force (600 lbf/12 in = 50 lbf) were added to an Ansys Static Structural model, and the simulation results can be seen below. The maximum normal stresses were -1.1268e5 psi in the drive-handle interface. In the handle body, the largest normal stress was 44849 psi. The maximum point load deflection was 0.34957 in.
 
-INSERT PHOTOS HERE
+![Baseline design deformation]({{ "assets/images/baseline-design-deform.png" | relative_url }}){: .full-width-image}
+
+![Baseline design stress]({{ "assets/images/baseline-design-stress.png" | relative_url }}){: .full-width-image}
+
+![Baseline design stress closeup]({{ "assets/images/baseline-design-stress-closeup.png" | relative_url }}){: .full-width-image}
 
 ### FEM and Hand Calculation Comparison
 A summary of the calculations from both methods is provided in the table here:
@@ -76,11 +80,19 @@ Therefore, we expect the FEM for the improved design to be a good approximation 
 ### Hand Calculations, CAD Model, and Material Choice
 The spreadsheet calculator was used to compute calculations to iterate on the baseline design by updating material properties and geometric dimensions. 
 
-INSERT PHOTO HERE
+![Final design spreadsheet]({{ "assets/images/final-design-spreadsheet.png" | relative_url }}){: .full-width-image}
 
 Below are images of the CAD of our improved design to meet the requirements, with its key dimensions shown. 
 
-INSERT PHOTOS HERE
+![Final design L]({{ "assets/images/final-design-L.png" | relative_url }}){: .full-width-image}
+
+![Final design b]({{ "assets/images/final-design-b.png" | relative_url }}){: .full-width-image}
+
+![Final design h]({{ "assets/images/final-design-h.png" | relative_url }}){: .full-width-image}
+
+![Final design drive width]({{ "assets/images/final-design-drive-width.png" | relative_url }}){: .full-width-image}
+
+![Final design drive height]({{ "assets/images/final-design-drive-height.png" | relative_url }}){: .full-width-image}
 
 The material used is Ti-4V. The relevant mechanical properties are the Young’s Modulus (E) of 16.65 MPa and the Poisson’s ratio of .34.
 
@@ -88,21 +100,25 @@ The material used is Ti-4V. The relevant mechanical properties are the Young’s
 
 The loads and boundary conditions applied to the model are represented in the diagram below. The shaded green faces of the top drive were clamped by applying a deflection of 0 inches in the x, y, and z directions. A force in the -z-direction was applied to the face at the end of the handle.
 
-INSERT PHOTO
+![Final design loads diagram]({{ "assets/images/final-design-loads-diagram.png" | relative_url }}){: .full-width-image}
 
 Ansys Static Structural was used to observe the wrench’s behavior under a 600 lbf-in/19.5 in = 30.77 lbf lateral force on the drive. The contour plots of the maximum normal stress are shown.
 
-INSERT PHOTO
+![Final design stress]({{ "assets/images/final-design-stress.png" | relative_url }}){: .full-width-image}
 
 The normal stress results show a much higher maximum stress than our hand calculations predicted due to stress concentrations at the interface between the drive and handle.
 
-INSERT PHOTO
+![Final design stress closeup drive]({{ "assets/images/final-design-closeup-drive.png" | relative_url }}){: .full-width-image}
 
 At the interface between the drive and handle, the minimum and maximum stresses are at the boundary conditions where there are high nodal differences and do not necessarily represent what the part sees in reality. Using the probe in Ansys on the handle, we see that the maximum stresses we can reasonably expect on the part in reality are closer to 36,000-39,000 psi, which is closer to the hand-calculated maximum stress of 40,000 psi. On the opposite side of the handle in compression, we see a similar magnitude, but a negative value, compared to the maximum tensile stresses.
 
+![Final design stress closeup probe one]({{ "assets/images/final-design-closeup-probeone.png" | relative_url }}){: .full-width-image}
+
+![Final design stress closeup probe two]({{ "assets/images/final-design-closeup-probetwo.png" | relative_url }}){: .full-width-image}
+
 The deformation results show a minimum deflection of 0 inches where the drive is clamped, and a maximum deflection of 1.066 inches at the end of the handle.
 
-INSERT PHOTO
+![Final design deform]({{ "assets/images/final-design-deform.png" | relative_url }}){: .full-width-image}
 
 ### Other Design Considerations
 
