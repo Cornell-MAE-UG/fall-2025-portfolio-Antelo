@@ -7,7 +7,7 @@ image: assets/images/massage-gun.png
 subcollection: false
 ---
 
-For my System Dynamics course, I was tasked with exploring a system of interest, apply system dynamics princpiles to anaylze it's operation, and provide suggestions for improvement. I collaborated with 3 other students (Keira He, Sabrina Wang, and Dina Nabavian) to dissect a massage gun, characterize the system components, mathematically connect the inputs and outputs with block diagrams and a state space model, and provide ways feedback can be incorporated to improve the system. You can find our project proposal and final report embedded below.
+For my System Dynamics course, I was tasked with exploring a system of interest, apply system dynamics principles to anaylze its operation, and provide suggestions for improvement. I collaborated with 3 other students (Keira He, Sabrina Wang, and Dina Nabavian) to dissect a massage gun, characterize the system components, mathematically connect the inputs and outputs with block diagrams and a state space model, and provide ways feedback can be incorporated to improve the system. You can find our project proposal and final report embedded below.
 
 <iframe
   src="{{ '/assets/MAE3260_FinalGroupWork_proposal_template.docx - Google Docs.pdf' | relative_url | replace: ' ', '%20' }}"
