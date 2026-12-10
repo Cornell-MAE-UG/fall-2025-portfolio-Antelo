@@ -176,9 +176,11 @@ Below are images of the CAD of our improved design to meet the requirements, wit
 ![Final design h]({{ "assets/images/final-design-h.png" | relative_url }}){: .full-width-image}
 <p style="font-style: italic;">h=0.6 in</p>
 
-![Final design drive width]({{ "assets/images/final-design-drive-width.png" | relative_url }}){: .full-width-image}<p style="font-style: italic;">Drive width=0.375 in</p>
+![Final design drive width]({{ "assets/images/final-design-drive-width.png" | relative_url }}){: .full-width-image}
+<p style="font-style: italic;">Drive width=0.375 in</p>
 
-![Final design drive height]({{ "assets/images/final-design-drive-height.png" | relative_url }}){: .full-width-image} <p style="font-style: italic;">Drive height=0.375 in</p>
+![Final design drive height]({{ "assets/images/final-design-drive-height.png" | relative_url }}){: .full-width-image} 
+<p style="font-style: italic;">Drive height=0.375 in</p>
 
 The material used is Ti-4V. The relevant mechanical properties are the Young’s Modulus (E) of 16.65 MPa and the Poisson’s ratio of .34.
 
@@ -186,25 +188,31 @@ The material used is Ti-4V. The relevant mechanical properties are the Young’s
 
 The loads and boundary conditions applied to the model are represented in the diagram below. The shaded green faces of the top drive were clamped by applying a deflection of 0 inches in the x, y, and z directions. A force in the -z-direction was applied to the face at the end of the handle.
 
-![Final design loads diagram]({{ "assets/images/final-design-loads-diagram.png" | relative_url }}){: .full-width-image} <p style="font-style: italic;">Diagram of how loads and boundary conditions were applied to the model. </p>
+![Final design loads diagram]({{ "assets/images/final-design-loads-diagram.png" | relative_url }}){: .full-width-image} 
+<p style="font-style: italic;">Diagram of how loads and boundary conditions were applied to the model. </p>
 
 Ansys Static Structural was used to observe the wrench’s behavior under a 600 lbf-in/19.5 in = 30.77 lbf lateral force on the drive. The contour plots of the maximum normal stress are shown.
 
-![Final design stress]({{ "assets/images/final-design-stress.png" | relative_url }}){: .full-width-image} <p style="font-style: italic;">Normal stress results. </p>
+![Final design stress]({{ "assets/images/final-design-stress.png" | relative_url }}){: .full-width-image} 
+<p style="font-style: italic;">Normal stress results. </p>
 
 The normal stress results show a much higher maximum stress than our hand calculations predicted due to stress concentrations at the interface between the drive and handle.
 
-![Final design stress closeup drive]({{ "assets/images/final-design-stress-closeup-drive.png" | relative_url }}){: .full-width-image} <p style="font-style: italic;">Normal stress results at the drive-handle interface </p>
+![Final design stress closeup drive]({{ "assets/images/final-design-stress-closeup-drive.png" | relative_url }}){: .full-width-image} 
+<p style="font-style: italic;">Normal stress results at the drive-handle interface </p>
 
 At the interface between the drive and handle, the minimum and maximum stresses are at the boundary conditions where there are high nodal differences and do not necessarily represent what the part sees in reality. Using the probe in Ansys on the handle, we see that the maximum stresses we can reasonably expect on the part in reality are closer to 36,000-39,000 psi, which is closer to the hand-calculated maximum stress of 40,000 psi. On the opposite side of the handle in compression, we see a similar magnitude, but a negative value, compared to the maximum tensile stresses.
 
-![Final design stress closeup probe one]({{ "assets/images/final-design-stress-closeup-probeone.png" | relative_url }}){: .full-width-image} <p style="font-style: italic;">Side of handle in compression </p>
+![Final design stress closeup probe one]({{ "assets/images/final-design-stress-closeup-probeone.png" | relative_url }}){: .full-width-image} 
+<p style="font-style: italic;">Side of handle in compression </p>
 
-![Final design stress closeup probe two]({{ "assets/images/final-design-closeup-probetwo.png" | relative_url }}){: .full-width-image} <p style="font-style: italic;">Side of handle in tension </p>
+![Final design stress closeup probe two]({{ "assets/images/final-design-closeup-probetwo.png" | relative_url }}){: .full-width-image} 
+<p style="font-style: italic;">Side of handle in tension </p>
 
 The deformation results show a minimum deflection of 0 inches where the drive is clamped, and a maximum deflection of 1.066 inches at the end of the handle.
 
-![Final design deform]({{ "assets/images/final-design-deform.png" | relative_url }}){: .full-width-image} <p style="font-style: italic;">Deformation results</p>
+![Final design deform]({{ "assets/images/final-design-deform.png" | relative_url }}){: .full-width-image} 
+<p style="font-style: italic;">Deformation results</p>
 
 ### Other Design Considerations
 

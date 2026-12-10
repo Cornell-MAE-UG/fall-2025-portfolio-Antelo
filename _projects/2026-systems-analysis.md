@@ -2,10 +2,13 @@
 layout: project
 title: Massage Gun Analysis
 description: System Dynamics (MAE 3260) Device Analysis
-technologies: N/A
-image: assets/images/vineyard_image.png
+technologies: MATLAB, Simulink
+image: assets/images/IMG_6945.HEIC
 subcollection: false
 ---
 
-For my System Dynamics course, I will [insert project here]
+For my System Dynamics course, I was tasked with exploring a system of interest, apply system dynamics princpiles to anaylze it's operation, and provide suggestions for improvement. I collaborated with 3 other students (Keira He, Sabrina Wang, and Dina Nabavian) to dissect a massage gun, characterize the system components, mathematically connect the inputs and outputs with block diagrams and a state space model, and provide ways feedback can be incorporated to improve the system. You can find our project proposal and final report embedded below.
 
+[Download the PDF of the Project Report]({{ '/assets/MAE3260_FinalGroupWork_report.docx.pdf' | relative_url }})
+
+[Download the PDF of the Project Proposal]({{ '/assets/MAE3260_FinalGroupWork_proposal_template.docx - Google Docs.pdf' | relative_url }})
