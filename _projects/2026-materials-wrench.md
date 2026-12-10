@@ -125,29 +125,6 @@ A summary of the calculations from both methods is provided in the table here:
   }
 </style>
 
-<table>
-    <thead>
-        <tr>
-        <th scope="col">Analysis Method</th>
-        <th scope="col">Hand Calculations</th>
-        <th scope="col">FEM Analysis</th>
-        </tr>
-    </thead>
-  <tbody>
-    <tr>
-      <th scope="row">Total Deformation (in)</th>
-      <td>0.33</td>
-      <td>0.35</td>
-    </tr>
-    <tr>
-      <th scope="row">Maximum Normal Stress (psi)</th>
-      <td>4.5e4</td>
-      <td>On drive-handle interface: 1.1268e5
-        On wrench body: 4.49e4</td>
-    </tr>
-  </tbody>
-</table>
-
 
 <table class="grand-total-table">
   <thead>
