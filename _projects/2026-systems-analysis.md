@@ -3,7 +3,7 @@ layout: project
 title: Massage Gun Analysis
 description: System Dynamics (MAE 3260) Device Analysis
 technologies: MATLAB, Simulink
-image: assets/images/IMG_6945.HEIC
+image: assets/images/massage-gun.png
 subcollection: false
 ---
 
