@@ -38,6 +38,7 @@ Below is the spreadsheet calculator for the baseline design, including computed 
 A CAD model of the baseline design was produced in Fusion 360 including the ⅜ x ⅜ inch drive. Then, the clamped boundary condition and load point force (600 lbf/12 in = 50 lbf) were added to an Ansys Static Structural model, and the simulation results can be seen below. The maximum normal stresses were -1.1268e5 psi in the drive-handle interface. In the handle body, the largest normal stress was 44849 psi. The maximum point load deflection was 0.34957 in.
 
 ![Baseline design deformation]({{ "assets/images/baseline-design-deform.png" | relative_url }}){: .full-width-image}
+<p style="font-style: italic;">Baseline deformation results</p>
 
 ![Baseline design stress]({{ "assets/images/baseline-design-stress.png" | relative_url }}){: .full-width-image}
 
@@ -45,6 +46,18 @@ A CAD model of the baseline design was produced in Fusion 360 including the ⅜ 
 
 ### FEM and Hand Calculation Comparison
 A summary of the calculations from both methods is provided in the table here:
+
+<head>
+  <style>
+    table, th, td {
+      border: 1px solid black;
+      border-collapse: collapse;
+    }
+    th, td {
+      padding: 8px; /* Optional: adds breathing room inside cells */
+    }
+  </style>
+</head>
 
 <table>
     <thead>
@@ -108,11 +121,11 @@ Ansys Static Structural was used to observe the wrench’s behavior under a 600 
 
 The normal stress results show a much higher maximum stress than our hand calculations predicted due to stress concentrations at the interface between the drive and handle.
 
-![Final design stress closeup drive]({{ "assets/images/final-design-closeup-drive.png" | relative_url }}){: .full-width-image}
+![Final design stress closeup drive]({{ "assets/images/final-design-stress-closeup-drive.png" | relative_url }}){: .full-width-image}
 
 At the interface between the drive and handle, the minimum and maximum stresses are at the boundary conditions where there are high nodal differences and do not necessarily represent what the part sees in reality. Using the probe in Ansys on the handle, we see that the maximum stresses we can reasonably expect on the part in reality are closer to 36,000-39,000 psi, which is closer to the hand-calculated maximum stress of 40,000 psi. On the opposite side of the handle in compression, we see a similar magnitude, but a negative value, compared to the maximum tensile stresses.
 
-![Final design stress closeup probe one]({{ "assets/images/final-design-closeup-probeone.png" | relative_url }}){: .full-width-image}
+![Final design stress closeup probe one]({{ "assets/images/final-design-stress-closeup-probeone.png" | relative_url }}){: .full-width-image}
 
 ![Final design stress closeup probe two]({{ "assets/images/final-design-closeup-probetwo.png" | relative_url }}){: .full-width-image}
 
