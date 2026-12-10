@@ -9,6 +9,7 @@ subcollection: false
 
 For my Mechanics of Materials course, I was tasked with designing a non-ratcheting, 3/8 inch drive horizontally indicating torque wrench rated for 600 in-lbf. The design was to satisfy the following requirements:
 
+
 - Sustain 600 in-lbf torque for 10^5 cycles.
 - Attain at least a deflection of 1 inch at the rated torque of 600 in-lbf.
 - Safety factor of Xo = 2 for yield or brittle failure
@@ -18,9 +19,9 @@ For my Mechanics of Materials course, I was tasked with designing a non-ratcheti
 
 To design this component, I worked with fellow student Keira He to iterate from a baseline design with hand calculations, applying beam bending theory, fracture mechanics, and fatigue topics taught in MAE 3270. Then, the design was validate with FEM analysis in Ansys Static Structural.
 
-### Baseline Design
+# Baseline Design
 
-# Hand Calculations
+### Hand Calculations
 A spreadsheet calculator was used to compute calculations for our baseline design. Starting with the dimensions and material provided in HW 11, the parameters and resulting comparisons to the requirements are below. The assumptions made were:
 
 - Material properties values were the average of the ranges extracted from Ansys Granta EduPack.
@@ -32,22 +33,23 @@ Below is the spreadsheet calculator for the baseline design, including computed 
 
 INSERT PHOTO HERE
 
-# FEM Analysis
+### FEM Analysis
 
 A CAD model of the baseline design was produced in Fusion 360 including the ⅜ x ⅜ inch drive. Then, the clamped boundary condition and load point force (600 lbf/12 in = 50 lbf) were added to an Ansys Static Structural model, and the simulation results can be seen below. The maximum normal stresses were -1.1268e5 psi in the drive-handle interface. In the handle body, the largest normal stress was 44849 psi. The maximum point load deflection was 0.34957 in.
 
 INSERT PHOTOS HERE
 
-# FEM and Hand Calculation Comparison
+### FEM and Hand Calculation Comparison
 A summary of the calculations from both methods is provided in the table here:
 
-<thead>
-    <tr>
-      <th scope="col">Analysis Method</th>
-      <th scope="col">Hand Calculations</th>
-      <th scope="col">FEM Analysis</th>
-    </tr>
-  </thead>
+<table>
+    <thead>
+        <tr>
+        <th scope="col">Analysis Method</th>
+        <th scope="col">Hand Calculations</th>
+        <th scope="col">FEM Analysis</th>
+        </tr>
+    </thead>
   <tbody>
     <tr>
       <th scope="row">Total Deformation (in)</th>
@@ -69,9 +71,9 @@ The FEM displacement and hand calculated displacement were similar, with a 14% d
 
 Therefore, we expect the FEM for the improved design to be a good approximation of the maximum deflection and normal stress, but have varying numbers in specific spots due to stress concentration and approximations of boundary and loading conditions.
 
-### Final Design
+# Final Design
 
-# Hand Calculations, CAD Model, and Material
+### Hand Calculations, CAD Model, and Material Choice
 The spreadsheet calculator was used to compute calculations to iterate on the baseline design by updating material properties and geometric dimensions. 
 
 INSERT PHOTO HERE
@@ -82,7 +84,7 @@ INSERT PHOTOS HERE
 
 The material used is Ti-4V. The relevant mechanical properties are the Young’s Modulus (E) of 16.65 MPa and the Poisson’s ratio of .34.
 
-# FEM Analysis
+### FEM Analysis
 
 The loads and boundary conditions applied to the model are represented in the diagram below. The shaded green faces of the top drive were clamped by applying a deflection of 0 inches in the x, y, and z directions. A force in the -z-direction was applied to the face at the end of the handle.
 
@@ -102,7 +104,7 @@ The deformation results show a minimum deflection of 0 inches where the drive is
 
 INSERT PHOTO
 
-# Other Design Considerations
+### Other Design Considerations
 
 A summary of the cost, weight, and environmental considerations of the design are:
 
@@ -112,7 +114,7 @@ A summary of the cost, weight, and environmental considerations of the design ar
 - Machinability: Difficult. Titanium alloys require special toolings to combat adverse effects of the material’s low heat conductivity.
 - Corrosion resistance: Excellent
 
-### Reflection
+# Reflection
 
 Other considerations for this design, if it were to be manufactured and sold, are:
 - Availability of the alloy material, and other supply-chain logistics for the tools required to produce the geometry. 
